@@ -1,4 +1,3 @@
-# open file
 input_file = open("students.txt", "r")
 
 lines = input_file.readlines()
